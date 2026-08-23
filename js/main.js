@@ -1,5 +1,5 @@
 // Set target tanggal
-const countDownDate = new Date("Sep 26, 2025 17:00:00").getTime();
+const countDownDate = new Date("Sep 04, 2026 17:00:00").getTime();
 
 const x = setInterval(function() {
   const now = new Date().getTime();
